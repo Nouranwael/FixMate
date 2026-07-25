@@ -1,0 +1,976 @@
+{
+  "project_name": "FixMate AI",
+  "version": "1.0",
+  "device_type": "washing_machine",
+  "supported_brands": [
+    "LG",
+    "Samsung"
+  ],
+  "fault_categories": [
+    {
+      "category": "control_panel",
+      "name_ar": "مشكلة لوحة التحكم",
+      "default_risk": "low",
+      "fault_count": 1
+    },
+    {
+      "category": "door",
+      "name_ar": "مشكلة الباب أو القفل",
+      "default_risk": "medium",
+      "fault_count": 2
+    },
+    {
+      "category": "drainage",
+      "name_ar": "مشكلة صرف المياه",
+      "default_risk": "medium",
+      "fault_count": 2
+    },
+    {
+      "category": "electrical",
+      "name_ar": "مشكلة كهربائية",
+      "default_risk": "high",
+      "fault_count": 2
+    },
+    {
+      "category": "excessive_suds",
+      "name_ar": "رغوة زائدة",
+      "default_risk": "low",
+      "fault_count": 2
+    },
+    {
+      "category": "leak",
+      "name_ar": "تسريب مياه",
+      "default_risk": "high",
+      "fault_count": 1
+    },
+    {
+      "category": "maintenance",
+      "name_ar": "صيانة دورية",
+      "default_risk": "low",
+      "fault_count": 1
+    },
+    {
+      "category": "motor",
+      "name_ar": "مشكلة الموتور أو دوران الحلة",
+      "default_risk": "high",
+      "fault_count": 3
+    },
+    {
+      "category": "overflow",
+      "name_ar": "زيادة مستوى المياه",
+      "default_risk": "high",
+      "fault_count": 2
+    },
+    {
+      "category": "temperature_sensor",
+      "name_ar": "مشكلة الحرارة أو السخان",
+      "default_risk": "high",
+      "fault_count": 2
+    },
+    {
+      "category": "unbalanced_load",
+      "name_ar": "عدم توازن الحمولة",
+      "default_risk": "low",
+      "fault_count": 2
+    },
+    {
+      "category": "water_level_sensor",
+      "name_ar": "مشكلة حساس مستوى المياه",
+      "default_risk": "high",
+      "fault_count": 1
+    },
+    {
+      "category": "water_supply",
+      "name_ar": "مشكلة دخول المياه",
+      "default_risk": "medium",
+      "fault_count": 4
+    }
+  ],
+  "faults": [
+    {
+      "fault_id": "SAM-001",
+      "brand": "Samsung",
+      "error_codes": [
+        "4C",
+        "4E",
+        "nF",
+        "1 4C"
+      ],
+      "category": "water_supply",
+      "risk_level": "medium",
+      "problem_ar": "الغسالة لا تستقبل المياه بصورة صحيحة.",
+      "possible_causes_ar": [
+        "محبس المياه مغلق",
+        "خرطوم دخول المياه مثني أو مسدود",
+        "فلتر المدخل متسخ",
+        "ضغط المياه ضعيف"
+      ],
+      "safe_steps_ar": [
+        "فتح المحابس",
+        "فحص الخراطيم",
+        "تنظيف فلتر المدخل بعد غلق المياه",
+        "فصل الكهرباء دقيقة ثم إعادة المحاولة"
+      ],
+      "stop_conditions_ar": [
+        "استمرار الكود",
+        "وجود تسريب",
+        "عدم القدرة على الوصول بأمان"
+      ],
+      "technician_required_if_persistent": true,
+      "home_action_allowed": true,
+      "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+      "data_origin": "official_support_paraphrase"
+    },
+    {
+      "fault_id": "SAM-002",
+      "brand": "Samsung",
+      "error_codes": [
+        "4C2",
+        "4E2",
+        "CE",
+        "14C2",
+        "nF1"
+      ],
+      "category": "water_supply",
+      "risk_level": "low",
+      "problem_ar": "غالبًا خراطيم المياه الساخنة والباردة متبدلة.",
+      "possible_causes_ar": [
+        "توصيل خرطوم البارد بمدخل الساخن والعكس"
+      ],
+      "safe_steps_ar": [
+        "غلق المياه",
+        "تصحيح توصيل الخراطيم"
+      ],
+      "stop_conditions_ar": [
+        "استمرار الكود",
+        "عدم وضوح التوصيل"
+      ],
+      "technician_required_if_persistent": true,
+      "home_action_allowed": true,
+      "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+      "data_origin": "official_support_paraphrase"
+    },
+    {
+      "fault_id": "SAM-003",
+      "brand": "Samsung",
+      "error_codes": [
+        "5C",
+        "5E",
+        "SE",
+        "nd",
+        "SC",
+        "1 5C"
+      ],
+      "category": "drainage",
+      "risk_level": "medium",
+      "problem_ar": "الغسالة لا تصرف المياه أو تصرفها ببطء.",
+      "possible_causes_ar": [
+        "فلتر الطرد مسدود",
+        "خرطوم الصرف مثني أو مسدود",
+        "مضخة الصرف لا تعمل جيدًا"
+      ],
+      "safe_steps_ar": [
+        "فصل الكهرباء",
+        "فحص خرطوم الصرف",
+        "تصريف المياه بحذر",
+        "تنظيف فلتر الطرد حسب دليل الموديل"
+      ],
+      "stop_conditions_ar": [
+        "رائحة احتراق",
+        "صوت مضخة غير طبيعي",
+        "استمرار الكود"
+      ],
+      "technician_required_if_persistent": true,
+      "home_action_allowed": true,
+      "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+      "data_origin": "official_support_paraphrase"
+    },
+    {
+      "fault_id": "SAM-004",
+      "brand": "Samsung",
+      "error_codes": [
+        "OE",
+        "0E",
+        "OC",
+        "0C",
+        "1 OC",
+        "1 0C"
+      ],
+      "category": "overflow",
+      "risk_level": "high",
+      "problem_ar": "يوجد مستوى مياه زائد داخل الغسالة.",
+      "possible_causes_ar": [
+        "صمام دخول المياه",
+        "حساس مستوى المياه",
+        "مشكلة صرف"
+      ],
+      "safe_steps_ar": [
+        "إيقاف البرنامج",
+        "غلق محبس المياه",
+        "فصل الكهرباء إذا كان آمنًا"
+      ],
+      "stop_conditions_ar": [
+        "استمرار دخول المياه",
+        "مياه قرب الكهرباء",
+        "تكرار الكود"
+      ],
+      "technician_required_if_persistent": true,
+      "home_action_allowed": false,
+      "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+      "data_origin": "official_support_paraphrase"
+    },
+    {
+      "fault_id": "SAM-005",
+      "brand": "Samsung",
+      "error_codes": [
+        "dE",
+        "dE1",
+        "dE2",
+        "dC",
+        "dC1",
+        "dL",
+        "FL",
+        "LO"
+      ],
+      "category": "door",
+      "risk_level": "medium",
+      "problem_ar": "باب الغسالة غير مغلق أو غير مقفول بصورة صحيحة.",
+      "possible_causes_ar": [
+        "قطعة ملابس عالقة",
+        "مشكلة في القفل",
+        "الباب غير مغلق بالكامل"
+      ],
+      "safe_steps_ar": [
+        "إزالة الملابس العالقة",
+        "إغلاق الباب دون قوة",
+        "إعادة تشغيل البرنامج"
+      ],
+      "stop_conditions_ar": [
+        "تلف القفل",
+        "وجود مياه والباب مغلق",
+        "عدم فتح الباب بعد الصرف"
+      ],
+      "technician_required_if_persistent": true,
+      "home_action_allowed": true,
+      "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+      "data_origin": "official_support_paraphrase"
+    },
+    {
+      "fault_id": "SAM-006",
+      "brand": "Samsung",
+      "error_codes": [
+        "SUd",
+        "5UD",
+        "Sd",
+        "5d",
+        "SUdS",
+        "5Ud5"
+      ],
+      "category": "excessive_suds",
+      "risk_level": "low",
+      "problem_ar": "الغسالة اكتشفت كمية رغوة زائدة.",
+      "possible_causes_ar": [
+        "مسحوق زائد",
+        "مسحوق غير مناسب للأوتوماتيك"
+      ],
+      "safe_steps_ar": [
+        "الانتظار حتى تقل الرغوة",
+        "تقليل المنظف",
+        "تشغيل شطف فارغ عند الحاجة"
+      ],
+      "stop_conditions_ar": [
+        "تسريب رغوة أو مياه",
+        "تكرار المشكلة"
+      ],
+      "technician_required_if_persistent": false,
+      "home_action_allowed": true,
+      "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+      "data_origin": "official_support_paraphrase"
+    },
+    {
+      "fault_id": "SAM-007",
+      "brand": "Samsung",
+      "error_codes": [
+        "UE",
+        "Ub",
+        "U6",
+        "Ur",
+        "1 Ub",
+        "1U6"
+      ],
+      "category": "unbalanced_load",
+      "risk_level": "low",
+      "problem_ar": "توزيع الملابس داخل الحلة غير متوازن.",
+      "possible_causes_ar": [
+        "قطعة ثقيلة منفردة",
+        "الملابس في جانب واحد",
+        "الغسالة غير مستوية"
+      ],
+      "safe_steps_ar": [
+        "إعادة توزيع الملابس",
+        "موازنة الحمولة",
+        "التأكد من استواء الغسالة"
+      ],
+      "stop_conditions_ar": [
+        "اهتزاز عنيف",
+        "صوت طرق معدني",
+        "تكرار الكود"
+      ],
+      "technician_required_if_persistent": true,
+      "home_action_allowed": true,
+      "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+      "data_origin": "official_support_paraphrase"
+    },
+    {
+      "fault_id": "SAM-008",
+      "brand": "Samsung",
+      "error_codes": [
+        "9C1",
+        "9C2",
+        "PF",
+        "UC",
+        "9E1",
+        "9E2",
+        "19C1",
+        "19C2"
+      ],
+      "category": "electrical",
+      "risk_level": "high",
+      "problem_ar": "الغسالة اكتشفت مشكلة في مصدر الكهرباء أو انقطاعًا في الطاقة.",
+      "possible_causes_ar": [
+        "تذبذب الجهد",
+        "وصلة كهربائية",
+        "انقطاع الكهرباء",
+        "فصل القاطع"
+      ],
+      "safe_steps_ar": [
+        "استخدام مقبس مستقل",
+        "عدم استخدام مشترك",
+        "إعادة المحاولة بعد استقرار الكهرباء"
+      ],
+      "stop_conditions_ar": [
+        "شرر أو دخان",
+        "رائحة احتراق",
+        "سخونة القابس",
+        "تكرار فصل القاطع"
+      ],
+      "technician_required_if_persistent": true,
+      "home_action_allowed": false,
+      "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+      "data_origin": "official_support_paraphrase"
+    },
+    {
+      "fault_id": "SAM-009",
+      "brand": "Samsung",
+      "error_codes": [
+        "1E",
+        "LE",
+        "1C",
+        "LC",
+        "LC1",
+        "1 LC"
+      ],
+      "category": "leak",
+      "risk_level": "high",
+      "problem_ar": "تم اكتشاف تسريب أو مشكلة في مستوى المياه أو حساسه.",
+      "possible_causes_ar": [
+        "تسريب خرطوم",
+        "رغوة زائدة",
+        "حساس مستوى المياه",
+        "خرطوم مثني"
+      ],
+      "safe_steps_ar": [
+        "إيقاف الغسالة",
+        "غلق محبس المياه",
+        "فحص الخراطيم بصريًا"
+      ],
+      "stop_conditions_ar": [
+        "مياه قرب الكهرباء",
+        "تسريب مستمر",
+        "استمرار الكود"
+      ],
+      "technician_required_if_persistent": true,
+      "home_action_allowed": false,
+      "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+      "data_origin": "official_support_paraphrase"
+    },
+    {
+      "fault_id": "SAM-010",
+      "brand": "Samsung",
+      "error_codes": [
+        "E2",
+        "bE2",
+        "6E2",
+        "BE2",
+        "8E2"
+      ],
+      "category": "control_panel",
+      "risk_level": "low",
+      "problem_ar": "قد يكون أحد أزرار لوحة التحكم عالقًا.",
+      "possible_causes_ar": [
+        "زر عالق",
+        "أتربة أو رطوبة",
+        "تلف الزر"
+      ],
+      "safe_steps_ar": [
+        "إيقاف الغسالة",
+        "تحريك الأزرار برفق",
+        "تجفيف اللوحة خارجيًا"
+      ],
+      "stop_conditions_ar": [
+        "زر مكسور",
+        "عودة الكود",
+        "رطوبة داخلية"
+      ],
+      "technician_required_if_persistent": true,
+      "home_action_allowed": true,
+      "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+      "data_origin": "official_support_paraphrase"
+    },
+    {
+      "fault_id": "SAM-011",
+      "brand": "Samsung",
+      "error_codes": [
+        "3E",
+        "3C",
+        "E3",
+        "1 3C"
+      ],
+      "category": "motor",
+      "risk_level": "high",
+      "problem_ar": "تم اكتشاف عطل متعلق بالموتور في بعض الموديلات.",
+      "possible_causes_ar": [
+        "تحميل زائد",
+        "عطل موتور أو حساس سرعة",
+        "جسم يعيق دوران الحلة"
+      ],
+      "safe_steps_ar": [
+        "إيقاف الغسالة",
+        "تقليل الحمولة",
+        "إعادة التشغيل مرة واحدة"
+      ],
+      "stop_conditions_ar": [
+        "الحلة لا تدور",
+        "صوت طحن",
+        "عودة الكود",
+        "رائحة احتراق"
+      ],
+      "technician_required_if_persistent": true,
+      "home_action_allowed": false,
+      "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+      "data_origin": "official_support_paraphrase"
+    },
+    {
+      "fault_id": "SAM-012",
+      "brand": "Samsung",
+      "error_codes": [
+        "tE",
+        "tE1",
+        "tC",
+        "HC",
+        "HE",
+        "HE1"
+      ],
+      "category": "temperature_sensor",
+      "risk_level": "high",
+      "problem_ar": "تم اكتشاف عطل في حساس الحرارة أو السخان.",
+      "possible_causes_ar": [
+        "حساس حرارة",
+        "السخان أو الدائرة",
+        "توصيل داخلي"
+      ],
+      "safe_steps_ar": [
+        "إيقاف الغسالة وفصل الكهرباء",
+        "عدم فتح أجزاء داخلية"
+      ],
+      "stop_conditions_ar": [
+        "سخونة غير طبيعية",
+        "رائحة احتراق",
+        "عودة الكود"
+      ],
+      "technician_required_if_persistent": true,
+      "home_action_allowed": false,
+      "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+      "data_origin": "official_support_paraphrase"
+    },
+    {
+      "fault_id": "LG-001",
+      "brand": "LG",
+      "error_codes": [
+        "IE"
+      ],
+      "category": "water_supply",
+      "risk_level": "medium",
+      "problem_ar": "الغسالة تواجه مشكلة في دخول المياه.",
+      "possible_causes_ar": [
+        "المحابس غير مفتوحة",
+        "خرطوم الدخول مثني",
+        "فلتر المدخل مسدود",
+        "ضغط المياه منخفض"
+      ],
+      "safe_steps_ar": [
+        "فتح المحابس",
+        "فحص الخراطيم",
+        "تنظيف فلتر الدخول بعد غلق المياه"
+      ],
+      "stop_conditions_ar": [
+        "تسريب",
+        "استمرار الكود",
+        "ضغط مياه غير مناسب"
+      ],
+      "technician_required_if_persistent": true,
+      "home_action_allowed": true,
+      "source_url": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+      "data_origin": "official_support_paraphrase"
+    },
+    {
+      "fault_id": "LG-002",
+      "brand": "LG",
+      "error_codes": [
+        "OE"
+      ],
+      "category": "drainage",
+      "risk_level": "medium",
+      "problem_ar": "الغسالة لا تستطيع تصريف المياه.",
+      "possible_causes_ar": [
+        "خرطوم الصرف مثني أو مسدود",
+        "فلتر مضخة الصرف مسدود",
+        "المضخة لا تعمل"
+      ],
+      "safe_steps_ar": [
+        "فصل الكهرباء",
+        "فحص الخرطوم",
+        "تنظيف فلتر المضخة"
+      ],
+      "stop_conditions_ar": [
+        "رائحة احتراق",
+        "صوت مضخة غير طبيعي",
+        "عودة الكود"
+      ],
+      "technician_required_if_persistent": true,
+      "home_action_allowed": true,
+      "source_url": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+      "data_origin": "official_support_paraphrase"
+    },
+    {
+      "fault_id": "LG-003",
+      "brand": "LG",
+      "error_codes": [
+        "dE",
+        "dE1",
+        "dE2",
+        "dE3",
+        "dL"
+      ],
+      "category": "door",
+      "risk_level": "medium",
+      "problem_ar": "باب الغسالة أو الغطاء غير مغلق أو غير مقفول جيدًا.",
+      "possible_causes_ar": [
+        "ملابس عالقة",
+        "الباب غير مغلق",
+        "عطل قفل الباب"
+      ],
+      "safe_steps_ar": [
+        "إزالة العوائق",
+        "إغلاق الباب دون قوة",
+        "إعادة تشغيل البرنامج"
+      ],
+      "stop_conditions_ar": [
+        "تلف القفل",
+        "الباب لا يفتح مع وجود مياه",
+        "عودة الكود"
+      ],
+      "technician_required_if_persistent": true,
+      "home_action_allowed": true,
+      "source_url": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+      "data_origin": "official_support_paraphrase"
+    },
+    {
+      "fault_id": "LG-004",
+      "brand": "LG",
+      "error_codes": [
+        "uE",
+        "UE"
+      ],
+      "category": "unbalanced_load",
+      "risk_level": "low",
+      "problem_ar": "حمولة الغسيل غير متوازنة وقد تحتاج إعادة توزيع.",
+      "possible_causes_ar": [
+        "الملابس في ناحية واحدة",
+        "حمولة غير مناسبة",
+        "قطعة ثقيلة منفردة"
+      ],
+      "safe_steps_ar": [
+        "إعادة توزيع الملابس",
+        "إضافة أو إزالة قطع",
+        "التأكد من استواء الغسالة"
+      ],
+      "stop_conditions_ar": [
+        "اهتزاز عنيف",
+        "صوت معدني",
+        "تكرار الكود"
+      ],
+      "technician_required_if_persistent": true,
+      "home_action_allowed": true,
+      "source_url": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+      "data_origin": "official_support_paraphrase"
+    },
+    {
+      "fault_id": "LG-005",
+      "brand": "LG",
+      "error_codes": [
+        "LE"
+      ],
+      "category": "motor",
+      "risk_level": "high",
+      "problem_ar": "الموتور محمل فوق طاقته أو متوقف عن الحركة.",
+      "possible_causes_ar": [
+        "حمولة زائدة",
+        "جسم يعيق الحلة",
+        "عطل موتور أو حساس"
+      ],
+      "safe_steps_ar": [
+        "إيقاف الغسالة وتركها تبرد",
+        "تقليل الحمولة",
+        "إعادة المحاولة مرة واحدة"
+      ],
+      "stop_conditions_ar": [
+        "الحلة لا تدور",
+        "صوت طحن",
+        "عودة الكود",
+        "رائحة احتراق"
+      ],
+      "technician_required_if_persistent": true,
+      "home_action_allowed": false,
+      "source_url": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+      "data_origin": "official_support_paraphrase"
+    },
+    {
+      "fault_id": "LG-006",
+      "brand": "LG",
+      "error_codes": [
+        "FE"
+      ],
+      "category": "overflow",
+      "risk_level": "high",
+      "problem_ar": "مستوى المياه مرتفع جدًا وقد توجد مشكلة في صمام الدخول.",
+      "possible_causes_ar": [
+        "صمام دخول لا يغلق",
+        "حساس مستوى المياه"
+      ],
+      "safe_steps_ar": [
+        "غلق محبس المياه",
+        "تشغيل تصريف فقط إن كان آمنًا",
+        "فصل الكهرباء بعد التصريف"
+      ],
+      "stop_conditions_ar": [
+        "المياه تدخل والجهاز مطفأ",
+        "مياه قرب الكهرباء",
+        "استمرار الكود"
+      ],
+      "technician_required_if_persistent": true,
+      "home_action_allowed": false,
+      "source_url": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+      "data_origin": "official_support_paraphrase"
+    },
+    {
+      "fault_id": "LG-007",
+      "brand": "LG",
+      "error_codes": [
+        "PF"
+      ],
+      "category": "electrical",
+      "risk_level": "medium",
+      "problem_ar": "انقطاع أو اضطراب في الكهرباء أوقف الغسالة.",
+      "possible_causes_ar": [
+        "انقطاع الكهرباء",
+        "فصل القاطع",
+        "مشكلة مصدر الطاقة"
+      ],
+      "safe_steps_ar": [
+        "فصل الغسالة أو القاطع",
+        "الانتظار",
+        "إعادة الكهرباء وتجربة دورة"
+      ],
+      "stop_conditions_ar": [
+        "تكرار فصل القاطع",
+        "سخونة القابس",
+        "شرر أو رائحة احتراق"
+      ],
+      "technician_required_if_persistent": true,
+      "home_action_allowed": true,
+      "source_url": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+      "data_origin": "official_support_paraphrase"
+    },
+    {
+      "fault_id": "LG-008",
+      "brand": "LG",
+      "error_codes": [
+        "PE"
+      ],
+      "category": "water_level_sensor",
+      "risk_level": "high",
+      "problem_ar": "تم اكتشاف مشكلة في حساس مستوى المياه.",
+      "possible_causes_ar": [
+        "عطل حساس مستوى المياه",
+        "توصيل داخلي"
+      ],
+      "safe_steps_ar": [
+        "فصل الكهرباء",
+        "عدم فك أجزاء داخلية"
+      ],
+      "stop_conditions_ar": [
+        "ظهور الكود",
+        "امتلاء غير طبيعي",
+        "عدم توقف دخول المياه"
+      ],
+      "technician_required_if_persistent": true,
+      "home_action_allowed": false,
+      "source_url": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+      "data_origin": "official_support_paraphrase"
+    },
+    {
+      "fault_id": "LG-009",
+      "brand": "LG",
+      "error_codes": [
+        "sUD"
+      ],
+      "category": "excessive_suds",
+      "risk_level": "low",
+      "problem_ar": "الغسالة اكتشفت رغوة زائدة.",
+      "possible_causes_ar": [
+        "زيادة المنظف",
+        "منظف غير مناسب"
+      ],
+      "safe_steps_ar": [
+        "تقليل المنظف",
+        "الانتظار",
+        "تشغيل شطف عند الحاجة"
+      ],
+      "stop_conditions_ar": [
+        "تسريب",
+        "تكرار المشكلة"
+      ],
+      "technician_required_if_persistent": false,
+      "home_action_allowed": true,
+      "source_url": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+      "data_origin": "official_support_paraphrase"
+    },
+    {
+      "fault_id": "LG-010",
+      "brand": "LG",
+      "error_codes": [
+        "tCL"
+      ],
+      "category": "maintenance",
+      "risk_level": "low",
+      "problem_ar": "الغسالة تنبه إلى ضرورة تشغيل دورة تنظيف الحلة.",
+      "possible_causes_ar": [
+        "حل موعد تنظيف الحلة"
+      ],
+      "safe_steps_ar": [
+        "تفريغ الحلة",
+        "تشغيل Tub Clean وفق تعليمات الموديل"
+      ],
+      "stop_conditions_ar": [
+        "وجود رائحة احتراق أو تسريب"
+      ],
+      "technician_required_if_persistent": false,
+      "home_action_allowed": true,
+      "source_url": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+      "data_origin": "official_support_paraphrase"
+    },
+    {
+      "fault_id": "LG-011",
+      "brand": "LG",
+      "error_codes": [
+        "tE"
+      ],
+      "category": "temperature_sensor",
+      "risk_level": "high",
+      "problem_ar": "تم اكتشاف عطل في حساس الحرارة أو نظام التسخين.",
+      "possible_causes_ar": [
+        "حساس حرارة",
+        "دائرة التسخين"
+      ],
+      "safe_steps_ar": [
+        "فصل الكهرباء",
+        "عدم فك أجزاء داخلية"
+      ],
+      "stop_conditions_ar": [
+        "عودة الكود",
+        "سخونة أو رائحة احتراق"
+      ],
+      "technician_required_if_persistent": true,
+      "home_action_allowed": false,
+      "source_url": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+      "data_origin": "official_support_paraphrase"
+    },
+    {
+      "fault_id": "LG-012",
+      "brand": "LG",
+      "error_codes": [
+        "E6"
+      ],
+      "category": "motor",
+      "risk_level": "high",
+      "problem_ar": "قد توجد مشكلة في القابض أو جسم غريب يعيق الحركة.",
+      "possible_causes_ar": [
+        "عملة أو جسم غريب",
+        "عطل في القابض"
+      ],
+      "safe_steps_ar": [
+        "تفريغ الحلة",
+        "فحص الجزء المرئي فقط بعد فصل الكهرباء"
+      ],
+      "stop_conditions_ar": [
+        "عدم ظهور الجسم بوضوح",
+        "عودة الكود",
+        "صوت طحن"
+      ],
+      "technician_required_if_persistent": true,
+      "home_action_allowed": false,
+      "source_url": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+      "data_origin": "official_support_paraphrase"
+    },
+    {
+      "fault_id": "LG-013",
+      "brand": "LG",
+      "error_codes": [
+        "FF"
+      ],
+      "category": "water_supply",
+      "risk_level": "medium",
+      "problem_ar": "قد تكون خراطيم دخول أو صرف المياه متجمدة.",
+      "possible_causes_ar": [
+        "درجة حرارة منخفضة جدًا",
+        "تجمد خرطوم أو مضخة"
+      ],
+      "safe_steps_ar": [
+        "إيقاف الغسالة",
+        "تدفئة الخرطوم بلطف دون لهب",
+        "التأكد من زوال التجمد"
+      ],
+      "stop_conditions_ar": [
+        "تلف الخرطوم",
+        "تسريب بعد الذوبان",
+        "استمرار الكود"
+      ],
+      "technician_required_if_persistent": true,
+      "home_action_allowed": true,
+      "source_url": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+      "data_origin": "official_support_paraphrase"
+    }
+  ],
+  "safety_rules": [
+    {
+      "rule_id": "SAFE-001",
+      "trigger_ar": "رائحة احتراق أو شياط",
+      "risk_level": "critical",
+      "immediate_action_ar": "إيقاف الغسالة فورًا وفصلها من الكهرباء إذا كان ذلك آمنًا، وعدم تشغيلها حتى الفحص.",
+      "home_action_allowed": false,
+      "technician_required": true,
+      "source_url": "https://www.samsung.com/ae/support/home-appliances/how-to-handle-a-burning-smell-in-your-washing-machine/"
+    },
+    {
+      "rule_id": "SAFE-002",
+      "trigger_ar": "دخان أو شرر",
+      "risk_level": "critical",
+      "immediate_action_ar": "التوقف عن استخدام الجهاز فورًا وعدم لمسه إذا كانت هناك مياه قريبة، وطلب فني.",
+      "home_action_allowed": false,
+      "technician_required": true,
+      "source_url": "https://www.samsung.com/us/support/self-repair/"
+    },
+    {
+      "rule_id": "SAFE-003",
+      "trigger_ar": "مياه قرب المقبس أو السلك",
+      "risk_level": "critical",
+      "immediate_action_ar": "عدم لمس الماء أو الجهاز؛ فصل القاطع من مكان جاف وآمن إن أمكن وغلق محبس المياه.",
+      "home_action_allowed": false,
+      "technician_required": true,
+      "source_url": "https://www.lg.com/us/support/help-library/lg-washer-why-is-my-front-load-washing-machine-leaking--1431986512448"
+    },
+    {
+      "rule_id": "SAFE-004",
+      "trigger_ar": "الباب مقفول وبالداخل مياه أو حرارة عالية",
+      "risk_level": "high",
+      "immediate_action_ar": "عدم فتح الباب بالقوة؛ الانتظار للصرف والتبريد واتباع التصريف الطارئ الخاص بالموديل.",
+      "home_action_allowed": true,
+      "technician_required": false,
+      "source_url": "https://www.samsung.com/latin_en/support/home-appliances/how-can-i-open-the-door-of-my-washing-machine-during-operation/"
+    },
+    {
+      "rule_id": "SAFE-005",
+      "trigger_ar": "تنظيف فلتر الطرد",
+      "risk_level": "medium",
+      "immediate_action_ar": "فصل الكهرباء وتجهيز وعاء للمياه وعدم فتح الفلتر إذا كانت المياه ساخنة.",
+      "home_action_allowed": true,
+      "technician_required": false,
+      "source_url": "https://www.samsung.com/ae/support/home-appliances/how-to-handle-a-burning-smell-in-your-washing-machine/"
+    },
+    {
+      "rule_id": "SAFE-006",
+      "trigger_ar": "فك غطاء أو جزء داخلي",
+      "risk_level": "high",
+      "immediate_action_ar": "غير مسموح في الإصلاح المنزلي؛ يجب فصل الكهرباء وطلب فني.",
+      "home_action_allowed": false,
+      "technician_required": true,
+      "source_url": "https://www.samsung.com/us/support/self-repair/"
+    },
+    {
+      "rule_id": "SAFE-007",
+      "trigger_ar": "سخونة في الفيشة أو السلك",
+      "risk_level": "critical",
+      "immediate_action_ar": "إيقاف الاستخدام وفصل الكهرباء من القاطع إذا كان القابس غير آمن للمس.",
+      "home_action_allowed": false,
+      "technician_required": true,
+      "source_url": "https://www.samsung.com/us/support/self-repair/"
+    },
+    {
+      "rule_id": "SAFE-008",
+      "trigger_ar": "تكرار فصل القاطع",
+      "risk_level": "high",
+      "immediate_action_ar": "عدم تكرار التشغيل؛ يلزم فحص مصدر الكهرباء والجهاز.",
+      "home_action_allowed": false,
+      "technician_required": true,
+      "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10000997/"
+    },
+    {
+      "rule_id": "SAFE-009",
+      "trigger_ar": "تسريب من خرطوم الدخول",
+      "risk_level": "high",
+      "immediate_action_ar": "غلق محبس المياه وفحص الخراطيم بصريًا واستبدال الخرطوم إذا كان مشقوقًا.",
+      "home_action_allowed": true,
+      "technician_required": false,
+      "source_url": "https://www.lg.com/us/support/help-library/lg-washer-why-is-my-front-load-washing-machine-leaking--1431986512448"
+    },
+    {
+      "rule_id": "SAFE-010",
+      "trigger_ar": "كود غير معروف أو يختلف حسب الموديل",
+      "risk_level": "medium",
+      "immediate_action_ar": "طلب رقم الموديل وعدم تخمين معنى الكود؛ الرجوع لدليل الموديل.",
+      "home_action_allowed": false,
+      "technician_required": false,
+      "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10000997/"
+    },
+    {
+      "rule_id": "SAFE-011",
+      "trigger_ar": "صوت طحن أو احتكاك معدني",
+      "risk_level": "high",
+      "immediate_action_ar": "إيقاف الدورة وعدم تشغيل الحلة مرة أخرى حتى الفحص.",
+      "home_action_allowed": false,
+      "technician_required": true,
+      "source_url": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078"
+    },
+    {
+      "rule_id": "SAFE-012",
+      "trigger_ar": "رائحة مطاط أو كهرباء مستمرة",
+      "risk_level": "high",
+      "immediate_action_ar": "إيقاف الاستخدام وطلب إصلاح إذا استمرت الرائحة.",
+      "home_action_allowed": false,
+      "technician_required": true,
+      "source_url": "https://www.lg.com/us/support/help-library/lg-washer-troubleshooting-an-electrical-or-burning-rubber-smell--20150994646855"
+    }
+  ],
+  "usage_note": "Error-code meanings can vary by exact appliance model. The application should request the model number when the code is ambiguous, and safety rules must override generated troubleshooting advice."
+}

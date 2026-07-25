@@ -1,0 +1,15 @@
+streamlit
+flask
+requests
+torch
+transformers
+accelerate
+sentence-transformers
+faiss-cpu
+langchain
+langchain-community
+langchain-core
+pydantic
+numpy
+huggingface-hub
+safetensors
